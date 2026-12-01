@@ -4,7 +4,8 @@ Active Directory home lab demonstrating Windows Server administration, networkin
 Project Overview
 This project simulates an enterprise IT environment using Windows Server 2025 and Windows 11 Pro virtual machines. The purpose of this lab is to develop hands-on experience in system administration, network configuration, Active Directory, security, and technical troubleshooting.
 
-Technologies Used
+Technologies Used 
+
 Oracle VirtualBox
 Windows Server 2025
 Windows 11 Pro
