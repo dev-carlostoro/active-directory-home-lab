@@ -19,34 +19,34 @@ Network Type: Isolated Virtual LAN
 
 Phase 1: Virtual Machine Deployment
 
-Created three virtual machines using Oracle VirtualBox.
+-Created three virtual machines using Oracle VirtualBox.
 
-Installed Windows Server 2025.
+-Installed Windows Server 2025.
 
-Installed Windows 11 Pro on two client workstations.
+-Installed Windows 11 Pro on two client workstations.
 
-Configured virtual hardware and operating system settings.
+-Configured virtual hardware and operating system settings.
 
 Phase 2: Network Configuration
 
-Established an isolated internal network.
+-Established an isolated internal network.
 
-Assigned static IPv4 addresses.
+-Assigned static IPv4 addresses.
 
-Configured preferred DNS addresses.
+-Configured preferred DNS addresses.
 
-Verified network settings using ipconfig /all.
+-Verified network settings using ipconfig /all.
 
-Configured Windows Firewall inbound ICMPv4 rules.
+-Configured Windows Firewall inbound ICMPv4 rules.
 
-Successfully tested connectivity between all three virtual machines.
+-Successfully tested connectivity between all three virtual machines.
 
 Troubleshooting Experience
 
 APIPA Addressing Issue
 
-The server initially displayed a 169.254.x.x address. I resolved the issue by correcting the static IPv4 configuration and verifying the assigned address using Command Prompt.
+-The server initially displayed a 169.254.x.x address. I resolved the issue by correcting the static IPv4 configuration and verifying the assigned address using Command Prompt.
 
 ICMP Connectivity Issue
 
-Initial ping tests resulted in request timeouts. I identified Windows Firewall as the cause and enabled the appropriate inbound ICMPv4 rules without disabling the firewall. Subsequent connectivity tests were successful.
+-Initial ping tests resulted in request timeouts. I identified Windows Firewall as the cause and enabled the appropriate inbound ICMPv4 rules without disabling the firewall. Subsequent connectivity tests were successful.
